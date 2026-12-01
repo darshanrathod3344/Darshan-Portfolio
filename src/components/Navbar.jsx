@@ -9,7 +9,6 @@ const NAV_ITEMS = [
   { id: 'experience', label: 'Experience' },
   { id: 'portfolio', label: 'Portfolio' },
   { id: 'education', label: 'Education' },
-  { id: 'contact', label: 'Contact' },
 ];
 
 export default function Navbar() {
