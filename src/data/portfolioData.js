@@ -33,7 +33,7 @@ export const portfolioData = {
 
   heroStats: [
     { value: '4+ Years', label: 'Unity & VR Experience' },
-    { value: '7+ Projects', label: 'VR & Multiscreen Apps' },
+    { value: '11+ Projects', label: 'VR & Multiscreen Apps' },
     { value: '100+ Levels', label: 'VR Puzzle Park Built' },
   ],
 
@@ -288,6 +288,82 @@ export const portfolioData = {
         'Built smooth controller-based point-and-select navigation suitable for first-time VR visitors',
         'Designed interactive campus maps and detailed location info views linked directly to hotspots',
         'Optimized panoramic media streaming for fast transitions and crisp visual clarity',
+      ],
+    },
+    {
+      id: 'digital-drs-vr',
+      filter: 'training',
+      category: 'Interactive VR Experience',
+      title: 'Digital DRS Experience',
+      stat: 'VR Recycling Sim',
+      image: './projects/digital-drs-vr.jpg',
+      shortDesc:
+        'Interactive VR recycling experience demonstrating plastic bottle return stages, character animations, and a simulated UPI/mobile refund flow.',
+      fullDesc:
+        'An interactive Virtual Reality Deposit Return System (DRS) experience built in Unity with intuitive VR UI, 3D environmental assets, character animations, and end-to-end plastic bottle recycling mechanics including a simulated UPI ID and mobile number refund workflow.',
+      tags: ['Unity VR', 'VR UI', 'Character Anim'],
+      highlights: [
+        'Designed and implemented an intuitive VR UI integrated with 3D models and environmental assets for an immersive recycling experience',
+        'Developed interactive VR mechanics and logic demonstrating the different stages of plastic bottle recycling',
+        'Integrated multiple character animations to enhance realism and user engagement',
+        'Implemented a simulated refund system allowing users to enter their UPI ID or mobile number to understand the bottle return and refund process',
+      ],
+    },
+    {
+      id: 'virtual-chemistry-lab',
+      filter: 'training',
+      category: 'Educational VR Science Lab',
+      title: 'Virtual Chemistry Lab',
+      stat: 'JSON & Free Lab',
+      image: './projects/virtual-chemistry-lab.jpg',
+      shortDesc:
+        'Immersive VR chemistry lab with teacher-customizable JSON experiments, Liquid Volume simulation, step-by-step controls, and Free Lab mode.',
+      fullDesc:
+        'An immersive Virtual Reality chemistry laboratory set up with 3D lab equipment, dynamic lighting, Liquid Volume chemical simulations, and a JSON-based experiment authoring workflow for teachers alongside guided student experiments and Free Lab exploration.',
+      tags: ['Unity VR', 'Liquid Volume', 'JSON Authoring'],
+      highlights: [
+        'Set up 3D laboratory objects, lighting, and interactive UI to create an immersive virtual chemistry lab experience',
+        'Developed teacher tools to create, customize, and save experiments in JSON format with chemical compatibility checks and step-sequence management',
+        'Implemented step-by-step experiment instructions with interactive controls so students can perform and progress through each step',
+        'Integrated a Liquid Volume package to simulate chemical liquids and volumes, plus a Free Lab mode for independent exploration',
+      ],
+    },
+    {
+      id: 'drone-control-vr',
+      filter: 'training',
+      category: 'VR Flight Training Simulation',
+      title: 'Drone Control Training VR Simulation',
+      stat: 'VR Flight Sim',
+      image: './projects/drone-control-vr.jpg',
+      shortDesc:
+        'Unity-based VR drone training simulation with physics-based flight mechanics, interactive flight missions, quizzes, and real-time assessments.',
+      fullDesc:
+        'A Unity-based Virtual Reality drone training simulation built for beginners to learn safe, realistic drone operation using physics-based flight mechanics, structured flight missions, challenges, quizzes, and real-time assessment feedback.',
+      tags: ['Unity VR', 'Flight Physics', 'VR Training'],
+      highlights: [
+        'Developed a Unity-based VR drone training simulation for beginners to learn safe and realistic drone operation',
+        'Implemented physics-based flight mechanics including takeoff, landing, altitude control, navigation, and maneuvering',
+        'Developed interactive flight missions, challenges, quizzes, and assessments with real-time feedback',
+        'Integrated VR interactions and realistic 3D environments for an immersive, risk-free drone training experience',
+      ],
+    },
+    {
+      id: 'industrial-safety-vr',
+      filter: 'training',
+      category: 'Enterprise VR Safety Simulation',
+      title: 'Industrial Safety Training VR Simulation',
+      stat: 'Meta Quest 3',
+      image: './projects/industrial-safety-vr.jpg',
+      shortDesc:
+        'Large-scale Unity VR safety training for oil & gas, energy, natural gas, and railways with hazard detection, emergency response, and Quest 3 tuning.',
+      fullDesc:
+        'A large-scale Unity Virtual Reality safety training simulation covering oil & gas, energy, natural gas, and railway industries, featuring hazard detection, emergency response workflows, assessments, and 3D performance optimization for stable FPS on Meta Quest 3.',
+      tags: ['Meta Quest 3', 'VR Safety', '3D Optimization'],
+      highlights: [
+        'Developed a large-scale Unity VR safety training simulation for oil & gas, energy, natural gas, and railway industries',
+        'Implemented hazard detection, emergency response, interactive objects, and realistic workplace safety scenarios',
+        'Developed interactive training workflows, challenges, and assessments to improve hazard awareness and workforce preparedness',
+        'Optimized large-scale 3D environments, assets, and rendering performance for stable FPS on Meta Quest 3',
       ],
     },
   ],
