@@ -16,7 +16,7 @@ export const portfolioData = {
     email: 'darshan.live0205@gmail.com',
     roleAvailability: 'Unity 3D & VR Developer',
     company: 'Moxmind Games',
-    resumeUrl: './Darshan_Rathod_BE_CE_FlowCV_Resume_2026-12-02.pdf',
+        resumeUrl: './Darshan_Rathod_BE_CE_Resume.pdf',
     featuredProject: {
       title: 'Tool Spin VR – Puzzle Park',
       category: 'Featured VR Experience',
